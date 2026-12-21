@@ -200,7 +200,7 @@ function drawImage(rate, planNow, planLate, message) {
   ctx.fillRect(0, 0, canvas.width, canvas.height);
 
   // แถบหัวสี
-  ctx.fillStyle = "#984c36";
+  ctx.fillStyle = "#1a465a";
   ctx.fillRect(0, 0, canvas.width, 90);
 
   // 8.2 หัวข้อ
@@ -233,7 +233,7 @@ function drawImage(rate, planNow, planLate, message) {
   }
 
   // 8.5 ข้อความสรุปความต่าง
-  ctx.fillStyle = "#984c36";
+  ctx.fillStyle = "#1a465a";
   ctx.font = "bold 24px " + FONT;
   ctx.fillText(message, 40, 430);
 }
